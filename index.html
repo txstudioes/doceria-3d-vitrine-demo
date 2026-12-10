@@ -1,0 +1,670 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="description" content="Doceria 3D: bolos confeitados personalizados de aniversário e mesversário em Jacareí, SP. Encomendas pelo WhatsApp e doces a pronta entrega de quinta a sábado." />
+    <meta name="theme-color" content="#f4f8fb" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#101418" media="(prefers-color-scheme: dark)" />
+    <meta name="referrer" content="strict-origin-when-cross-origin" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_BR" />
+    <meta property="og:site_name" content="Doceria 3D" />
+    <meta property="og:title" content="Doceria 3D | Bolos em Jacareí" />
+    <meta property="og:description" content="Doceria 3D: bolos confeitados personalizados de aniversário e mesversário em Jacareí, SP. Encomendas pelo WhatsApp e doces a pronta entrega de quinta a sábado." />
+    <meta property="og:image" content="assets/01-2026-11-24-bolo-delicado-pp.jpg" />
+    <meta property="og:image:alt" content="Bolo delicado verde e rosa com flores de chantilly" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="data:," />
+    <link rel="preload" as="image" href="assets/01-2026-11-24-bolo-delicado-pp.jpg" fetchpriority="high" />
+    <title>Doceria 3D | Bolos em Jacareí</title>
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Bakery",
+        "name": "Doceria 3D",
+        "description": "Bolos confeitados personalizados de aniversário e mesversário em Jacareí, SP. Encomendas pelo WhatsApp e doces a pronta entrega de quinta a sábado.",
+        "image": "assets/01-2026-11-24-bolo-delicado-pp.jpg",
+        "telephone": "+55-12-99117-2727",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "Rua Anselmo Turci, 100, Jardim Nova Esperança",
+          "addressLocality": "Jacareí",
+          "addressRegion": "SP",
+          "postalCode": "12324-470",
+          "addressCountry": "BR"
+        },
+        "sameAs": ["https://www.instagram.com/doceria3d/"]
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet" />
+    <style>
+      :root {
+        --bg: #f4f8fb;
+        --surface: #ffffff;
+        --surface-soft: #e9f1f8;
+        --ink: #2b3a46;
+        --ink-soft: #71828f;
+        --berry: #a4133c;
+        --berry-dark: #8a1032;
+        --wa: #1faa55;
+        --wa-dark: #157a3c;
+        --line: #d8e4ee;
+        --demo-bg: #dbeaf5;
+        --demo-ink: #33566e;
+        --shadow: 0 1px 2px rgba(43, 58, 70, 0.05);
+        --radius: 10px;
+      }
+      :root[data-theme="light"] {
+        color-scheme: light;
+      }
+      :root[data-theme="dark"] {
+        color-scheme: dark;
+        --bg: #101418;
+        --surface: #1a2129;
+        --surface-soft: #242e39;
+        --ink: #f2f6f9;
+        --ink-soft: #a8b8c4;
+        --berry: #f27396;
+        --berry-dark: #f58dab;
+        --wa: #2bc46a;
+        --wa-dark: #35d178;
+        --line: #2e3b47;
+        --demo-bg: #1a2129;
+        --demo-ink: #dbeaf5;
+        --shadow: 0 1px 2px rgba(0, 0, 0, 0.4);
+      }
+      * { box-sizing: border-box; }
+      html { scroll-behavior: smooth; }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font-family: "Nunito", system-ui, -apple-system, "Segoe UI", sans-serif;
+        font-size: 1rem;
+        line-height: 1.5;
+        padding-bottom: max(env(safe-area-inset-bottom, 0px), var(--bottom-padding, 0px));
+      }
+      img { display: block; max-width: 100%; }
+      a { color: inherit; }
+      button, input:not([type="checkbox"], [type="radio"]) { min-height: 2rem; }
+
+      /* Acessibilidade */
+      .skip-link {
+        position: absolute;
+        left: 1rem;
+        top: -4rem;
+        z-index: 40;
+        background: var(--berry);
+        color: #fff;
+        font-weight: 800;
+        padding: 0.6rem 1rem;
+        border-radius: 0 0 8px 8px;
+        text-decoration: none;
+        transition: top 0.15s ease;
+      }
+      :root[data-theme="dark"] .skip-link { color: #1c0a12; }
+      .skip-link:focus-visible { top: 0; outline: 2px solid var(--ink); outline-offset: 2px; }
+      .btn:focus-visible, .info-link:focus-visible { outline: 2px solid var(--berry); outline-offset: 2px; }
+      @media (prefers-reduced-motion: reduce) {
+        html { scroll-behavior: auto; }
+        *, *::before, *::after { transition: none !important; }
+      }
+
+      .demo-bar {
+        background: var(--demo-bg);
+        color: var(--demo-ink);
+        text-align: center;
+        font-weight: 700;
+        letter-spacing: 0.22em;
+        text-indent: 0.22em;
+        font-size: 0.78rem;
+        padding: 0.5rem 1rem;
+        text-transform: uppercase;
+      }
+
+      .wrap { max-width: 72rem; margin: 0 auto; padding: 0 1rem; }
+
+      /* Topo da loja (padrão marketplace) */
+      .shop-top {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: var(--surface);
+        border-bottom: 1px solid var(--line);
+      }
+      .shop-top-inner {
+        display: flex;
+        align-items: center;
+        gap: 0.8rem;
+        padding-top: 0.7rem;
+        padding-bottom: 0.7rem;
+      }
+      .shop-id { min-width: 0; flex: 1; }
+      .shop-name {
+        font-family: "DM Serif Display", Georgia, serif;
+        font-size: 1.45rem;
+        line-height: 1.1;
+        margin: 0;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .shop-name .accent { color: var(--berry); }
+      .shop-meta {
+        margin: 0.1rem 0 0;
+        font-size: 0.85rem;
+        color: var(--ink-soft);
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
+      .theme-toggle {
+        display: inline-flex;
+        background: var(--surface-soft);
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 0.2rem;
+        gap: 0.2rem;
+        flex: none;
+      }
+      .theme-btn {
+        appearance: none;
+        border: 0;
+        background: transparent;
+        color: var(--ink-soft);
+        font: inherit;
+        font-weight: 800;
+        font-size: 0.85rem;
+        padding: 0.35rem 0.85rem;
+        border-radius: 999px;
+        cursor: pointer;
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        min-height: 2.2rem;
+      }
+      .theme-btn .swatch {
+        width: 0.85rem;
+        height: 0.85rem;
+        border-radius: 50%;
+        flex: none;
+        border: 1px solid var(--line);
+      }
+      .theme-btn .swatch-light { background: #ffffff; }
+      .theme-btn .swatch-dark { background: #101418; }
+      .theme-btn.is-active { background: var(--berry); color: #fff; }
+      :root[data-theme="dark"] .theme-btn.is-active { color: #1c0a12; }
+      .theme-btn:focus-visible { outline: 2px solid var(--berry); outline-offset: 2px; }
+
+      .search-row { padding-bottom: 0.7rem; }
+      .search-box { position: relative; }
+      .search-box svg {
+        position: absolute;
+        left: 0.85rem;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 1.15rem;
+        height: 1.15rem;
+        color: var(--ink-soft);
+        pointer-events: none;
+      }
+      .search-box input {
+        width: 100%;
+        font: inherit;
+        font-size: 1rem;
+        color: var(--ink);
+        background: var(--surface-soft);
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 0.65rem 1rem 0.65rem 2.5rem;
+        min-height: 2.9rem;
+      }
+      .search-box input::placeholder { color: var(--ink-soft); }
+      .search-box input:focus-visible { outline: 2px solid var(--berry); outline-offset: 1px; }
+
+      /* Categorias */
+      .cats {
+        display: flex;
+        gap: 0.5rem;
+        flex-wrap: wrap;
+        padding: 1rem 0 0.2rem;
+      }
+      .cat-chip {
+        appearance: none;
+        border: 1px solid var(--line);
+        background: var(--surface);
+        color: var(--ink-soft);
+        font: inherit;
+        font-weight: 700;
+        font-size: 0.92rem;
+        padding: 0.45rem 1rem;
+        border-radius: 999px;
+        cursor: pointer;
+        min-height: 2.4rem;
+      }
+      .cat-chip.is-active { background: var(--berry); border-color: var(--berry); color: #fff; }
+      :root[data-theme="dark"] .cat-chip.is-active { color: #1c0a12; }
+      .cat-chip:focus-visible { outline: 2px solid var(--berry); outline-offset: 2px; }
+
+      /* Seções */
+      section { padding: 1.6rem 0 0.4rem; }
+      .section-head {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 1rem;
+        margin-bottom: 0.9rem;
+      }
+      .section-head h2 {
+        font-family: "DM Serif Display", Georgia, serif;
+        font-weight: 400;
+        font-size: 1.5rem;
+        margin: 0;
+      }
+      .section-head .count { color: var(--ink-soft); font-size: 0.9rem; font-weight: 700; white-space: nowrap; }
+
+      /* Grade de produtos */
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.7rem;
+      }
+      .card {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+        box-shadow: var(--shadow);
+      }
+      .card[hidden] { display: none; }
+      .card img { width: 100%; height: auto; aspect-ratio: 1 / 1; object-fit: cover; }
+      .card-body { padding: 0.7rem 0.8rem 0.85rem; display: flex; flex-direction: column; gap: 0.15rem; flex: 1; }
+      .card-body h3 { margin: 0; font-size: 1rem; line-height: 1.3; }
+      .card-body .detail { margin: 0; color: var(--ink-soft); font-size: 0.85rem; }
+      .card-body .price { margin: 0.35rem 0 0.6rem; font-weight: 800; color: var(--berry); font-size: 1rem; }
+      .card-body .btn { margin-top: auto; }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 0.5rem;
+        min-height: 2.7rem;
+        padding: 0.55rem 1rem;
+        border-radius: 8px;
+        font-weight: 800;
+        font-size: 0.95rem;
+        text-decoration: none;
+        transition: background 0.15s ease;
+      }
+      .btn svg { width: 1.15rem; height: 1.15rem; flex: none; }
+      .btn-wa { background: var(--wa); color: #fff; }
+      .btn-wa:hover { background: var(--wa-dark); }
+      :root[data-theme="dark"] .btn-wa { color: #0d2416; }
+      :root[data-theme="dark"] .btn-wa:hover { color: #0d2416; }
+
+      .no-results {
+        margin: 0;
+        padding: 1.6rem 1rem;
+        text-align: center;
+        color: var(--ink-soft);
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+      }
+      .no-results[hidden] { display: none; }
+
+      /* Tamanhos: uma linha só */
+      .sizes {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.6rem;
+      }
+      .size-item {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 0.7rem 0.9rem;
+        display: flex;
+        align-items: baseline;
+        gap: 0.6rem;
+      }
+      .size-item .size-name { font-weight: 800; color: var(--berry); font-size: 1.05rem; white-space: nowrap; }
+      .size-item .size-slices { color: var(--ink-soft); font-size: 0.9rem; }
+
+      /* Informações compactas */
+      .info-strip {
+        background: var(--surface);
+        border: 1px solid var(--line);
+        border-radius: var(--radius);
+        padding: 1rem 1.1rem;
+        display: grid;
+        gap: 0.55rem;
+        font-size: 0.97rem;
+      }
+      .info-strip p { margin: 0; }
+      .info-strip .days { font-weight: 800; color: var(--berry-dark); }
+      .info-links { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 0.4rem; }
+      .info-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.5rem;
+        min-height: 2.7rem;
+        padding: 0.55rem 1rem;
+        border-radius: 8px;
+        border: 1px solid var(--line);
+        background: var(--surface);
+        font-weight: 800;
+        font-size: 0.95rem;
+        text-decoration: none;
+      }
+      .info-link svg { width: 1.15rem; height: 1.15rem; color: var(--berry); flex: none; }
+      .info-link:hover { background: var(--surface-soft); }
+
+      footer {
+        margin-top: 2.2rem;
+        border-top: 1px solid var(--line);
+        padding: 1.4rem 0 1.8rem;
+        text-align: center;
+        color: var(--ink-soft);
+        font-size: 0.92rem;
+      }
+      footer p { margin: 0.1rem 0; }
+      footer .foot-name { font-weight: 800; color: var(--ink); }
+
+      @media (min-width: 40rem) {
+        .grid { grid-template-columns: repeat(3, 1fr); gap: 0.9rem; }
+        .sizes { grid-template-columns: repeat(4, 1fr); }
+      }
+      @media (min-width: 64rem) {
+        .grid { grid-template-columns: repeat(4, 1fr); }
+      }
+    </style>
+  </head>
+  <body>
+    <a class="skip-link" href="#bolos">Pular para os bolos</a>
+
+    <svg width="0" height="0" style="position: absolute" aria-hidden="true" focusable="false">
+      <defs>
+        <symbol id="icon-whatsapp" viewBox="0 0 24 24">
+          <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.25-1.38a9.9 9.9 0 0 0 4.79 1.22c5.46 0 9.9-4.45 9.9-9.91C21.95 6.45 17.5 2 12.04 2zm0 18.13a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.54-3.7 8.24-8.24 8.24zm4.52-6.16c-.25-.13-1.47-.72-1.69-.8-.23-.09-.39-.13-.56.12-.16.25-.64.8-.78.97-.14.16-.29.18-.54.06-.25-.13-1.05-.38-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.51.11-.11.25-.29.37-.43.12-.15.16-.25.25-.41.08-.17.04-.31-.02-.43-.06-.13-.56-1.35-.77-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.13.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.58 1.74-1.14.27-.56.27-1.04.19-1.14-.08-.1-.23-.16-.48-.28z"/>
+        </symbol>
+        <symbol id="icon-instagram" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2.5" y="2.5" width="19" height="19" rx="5.5"/>
+            <circle cx="12" cy="12" r="4.2"/>
+            <circle cx="17.6" cy="6.4" r="0.6" fill="currentColor" stroke="none"/>
+          </g>
+        </symbol>
+        <symbol id="icon-search" viewBox="0 0 24 24">
+          <g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="11" cy="11" r="7"/>
+            <path d="M20 20l-3.8-3.8"/>
+          </g>
+        </symbol>
+      </defs>
+    </svg>
+
+    <div class="demo-bar" role="note">Demonstração</div>
+
+    <header class="shop-top">
+      <div class="wrap shop-top-inner">
+        <div class="shop-id">
+          <h1 class="shop-name">Doceria <span class="accent">3D</span></h1>
+          <p class="shop-meta">Bolos confeitados · Jacareí, SP</p>
+        </div>
+        <div class="theme-toggle" role="group" aria-label="Versão da vitrine">
+          <button type="button" class="theme-btn is-active" id="btn-theme-light" aria-pressed="true">
+            <span class="swatch swatch-light" aria-hidden="true"></span>
+            Branca
+          </button>
+          <button type="button" class="theme-btn" id="btn-theme-dark" aria-pressed="false">
+            <span class="swatch swatch-dark" aria-hidden="true"></span>
+            Preta
+          </button>
+        </div>
+      </div>
+      <div class="wrap search-row">
+        <div class="search-box">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-search"></use></svg>
+          <input type="search" id="search" placeholder="Buscar bolo ou tema..." aria-label="Buscar bolo ou tema" autocomplete="off" />
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <nav class="cats" aria-label="Categorias">
+        <button type="button" class="cat-chip is-active" data-filter="todos" aria-pressed="true">Todos</button>
+        <button type="button" class="cat-chip" aria-pressed="false" data-filter="aniversario">Aniversário</button>
+        <button type="button" class="cat-chip" aria-pressed="false" data-filter="mesversario">Mesversário</button>
+        <button type="button" class="cat-chip" aria-pressed="false" data-filter="tematico">Temáticos</button>
+        <button type="button" class="cat-chip" aria-pressed="false" data-filter="datas">Datas especiais</button>
+      </nav>
+
+      <section id="bolos" aria-labelledby="bolos-titulo">
+        <div class="section-head">
+          <h2 id="bolos-titulo">Bolos</h2>
+          <span class="count" id="grid-count" aria-live="polite">8 itens</span>
+        </div>
+        <div class="grid" id="grid">
+          <article class="card" data-cat="aniversario" data-name="bolo delicado aniversario pp">
+            <img width="1200" height="1384" fetchpriority="high" decoding="async" src="assets/01-2026-11-24-bolo-delicado-pp.jpg" alt="Bolo delicado verde e rosa com flores de chantilly" />
+            <div class="card-body">
+              <h3>Bolo delicado</h3>
+              <p class="detail">Tamanho PP · 12 a 15 fatias</p>
+              <p class="price">Consultar valor</p>
+              <a class="btn btn-wa" href="https://wa.me/5512991172727?text=Ol%C3%A1%21%20Vi%20o%20bolo%20delicado%20%28tamanho%20PP%2C%2012%20a%2015%20fatias%29%20na%20vitrine%20e%20quero%20consultar%20o%20valor." target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                Pedir este
+              </a>
+            </div>
+          </article>
+
+          <article class="card" data-cat="datas" data-name="bolos de natal e ano novo fim de ano">
+            <img width="1125" height="1500" decoding="async" src="assets/02-2026-11-15-natal-ano-novo.jpg" alt="Bolos de Natal e Ano Novo da Doceria 3D" loading="lazy" />
+            <div class="card-body">
+              <h3>Bolos de Natal e Ano Novo</h3>
+              <p class="detail">Edição de fim de ano · sob encomenda</p>
+              <p class="price">Consultar valor</p>
+              <a class="btn btn-wa" href="https://wa.me/5512991172727?text=Ol%C3%A1%21%20Vi%20os%20bolos%20de%20Natal%20e%20Ano%20Novo%20na%20vitrine%20e%20quero%20consultar%20o%20valor." target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                Pedir este
+              </a>
+            </div>
+          </article>
+
+          <article class="card" data-cat="tematico" data-name="bolo enrolados rapunzel tematico">
+            <img width="1125" height="1500" decoding="async" src="assets/03-2026-10-24-bolo-enrolados.jpg" alt="Bolo com tema Enrolados, com torre e flores coloridas" loading="lazy" />
+            <div class="card-body">
+              <h3>Bolo Enrolados</h3>
+              <p class="detail">Tema Enrolados · personalizado</p>
+              <p class="price">Consultar valor</p>
+              <a class="btn btn-wa" href="https://wa.me/5512991172727?text=Ol%C3%A1%21%20Vi%20o%20bolo%20Enrolados%20na%20vitrine%20e%20quero%20consultar%20o%20valor." target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                Pedir este
+              </a>
+            </div>
+          </article>
+
+          <article class="card" data-cat="aniversario" data-name="bolo tamanho p aniversario 20 25 fatias">
+            <img width="1200" height="1251" decoding="async" src="assets/04-2026-10-24-bolo-p-20-25-fatias.jpg" alt="Bolo confeitado tamanho P, de 20 a 25 fatias" loading="lazy" />
+            <div class="card-body">
+              <h3>Bolo tamanho P</h3>
+              <p class="detail">20 a 25 fatias</p>
+              <p class="price">Consultar valor</p>
+              <a class="btn btn-wa" href="https://wa.me/5512991172727?text=Ol%C3%A1%21%20Vi%20o%20bolo%20tamanho%20P%20%2820%20a%2025%20fatias%29%20na%20vitrine%20e%20quero%20consultar%20o%20valor." target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                Pedir este
+              </a>
+            </div>
+          </article>
+
+          <article class="card" data-cat="aniversario" data-name="bolo confeitado aniversario encomenda">
+            <img width="1200" height="1200" decoding="async" src="assets/05-2026-10-16-bolo-confeitado.jpg" alt="Bolo confeitado da Doceria 3D" loading="lazy" />
+            <div class="card-body">
+              <h3>Bolo confeitado</h3>
+              <p class="detail">Sob encomenda</p>
+              <p class="price">Consultar valor</p>
+              <a class="btn btn-wa" href="https://wa.me/5512991172727?text=Ol%C3%A1%21%20Vi%20o%20bolo%20confeitado%20na%20vitrine%20e%20quero%20consultar%20o%20valor." target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                Pedir este
+              </a>
+            </div>
+          </article>
+
+          <article class="card" data-cat="mesversario" data-name="bolo de mesversario bebe pp">
+            <img width="1125" height="1500" decoding="async" src="assets/06-2026-10-16-mesversario-pp.jpg" alt="Bolo de mesversário tamanho PP" loading="lazy" />
+            <div class="card-body">
+              <h3>Bolo de mesversário</h3>
+              <p class="detail">Tamanho PP · mês a mês do bebê</p>
+              <p class="price">Consultar valor</p>
+              <a class="btn btn-wa" href="https://wa.me/5512991172727?text=Ol%C3%A1%21%20Vi%20o%20bolo%20de%20mesvers%C3%A1rio%20%28tamanho%20PP%29%20na%20vitrine%20e%20quero%20consultar%20o%20valor." target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                Pedir este
+              </a>
+            </div>
+          </article>
+
+          <article class="card" data-cat="tematico" data-name="bolo harry potter tematico">
+            <img width="1141" height="1500" decoding="async" src="assets/07-2026-10-03-bolo-harry-potter.jpg" alt="Bolo dourado com tema Harry Potter, óculos, cachecol e pomo de ouro" loading="lazy" />
+            <div class="card-body">
+              <h3>Bolo Harry Potter</h3>
+              <p class="detail">Tema Harry Potter · personalizado</p>
+              <p class="price">Consultar valor</p>
+              <a class="btn btn-wa" href="https://wa.me/5512991172727?text=Ol%C3%A1%21%20Vi%20o%20bolo%20Harry%20Potter%20na%20vitrine%20e%20quero%20consultar%20o%20valor." target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                Pedir este
+              </a>
+            </div>
+          </article>
+
+          <article class="card" data-cat="aniversario datas" data-name="bolo com flores aniversario">
+            <img width="1200" height="1200" decoding="async" src="assets/08-2026-09-24-bolo-flores.jpg" alt="Bolo decorado com flores" loading="lazy" />
+            <div class="card-body">
+              <h3>Bolo com flores</h3>
+              <p class="detail">Decorado com flores · sob encomenda</p>
+              <p class="price">Consultar valor</p>
+              <a class="btn btn-wa" href="https://wa.me/5512991172727?text=Ol%C3%A1%21%20Vi%20o%20bolo%20com%20flores%20na%20vitrine%20e%20quero%20consultar%20o%20valor." target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+                Pedir este
+              </a>
+            </div>
+          </article>
+        </div>
+        <p class="no-results" id="no-results" hidden>Nenhum bolo encontrado. Tente outro termo ou veja todos.</p>
+      </section>
+
+      <section aria-labelledby="tamanhos-titulo">
+        <div class="section-head">
+          <h2 id="tamanhos-titulo">Tamanhos</h2>
+        </div>
+        <div class="sizes">
+          <div class="size-item"><span class="size-name">PP</span><span class="size-slices">12 a 15 fatias</span></div>
+          <div class="size-item"><span class="size-name">P</span><span class="size-slices">20 a 25 fatias</span></div>
+        </div>
+      </section>
+
+      <section aria-labelledby="info-titulo">
+        <div class="section-head">
+          <h2 id="info-titulo">Informações</h2>
+        </div>
+        <div class="info-strip">
+          <p><span class="days">Quinta a sábado:</span> doces a pronta entrega na loja.</p>
+          <p><span class="days">Terça, quarta e domingo:</span> só sob encomenda pelo WhatsApp.</p>
+          <p>Temas sob encomenda: Enrolados, Harry Potter, Lilo &amp; Stitch e flores.</p>
+          <div class="info-links">
+            <a class="info-link" href="https://wa.me/5512991172727?text=Ol%C3%A1%21%20Vim%20pela%20vitrine%20da%20Doceria%203D%20e%20quero%20fazer%20uma%20encomenda." target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-whatsapp"></use></svg>
+              WhatsApp (12) 99117-2727
+            </a>
+            <a class="info-link" href="https://www.instagram.com/doceria3d/" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><use href="#icon-instagram"></use></svg>
+              @doceria3d
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">
+        <p class="foot-name">Doceria 3D · Jacareí, SP</p>
+        <p>Rua Anselmo Turci, 100, Jardim Nova Esperança, Jacareí/SP, CEP 12324-470</p>
+        <p>Encomendas pelo WhatsApp: (12) 99117-2727</p>
+      </div>
+    </footer>
+
+    <script>
+      (function () {
+        "use strict";
+
+        /* Tema claro/escuro */
+        var root = document.documentElement;
+        var themeButtons = {
+          light: document.getElementById("btn-theme-light"),
+          dark: document.getElementById("btn-theme-dark")
+        };
+        function setTheme(theme) {
+          root.setAttribute("data-theme", theme);
+          Object.keys(themeButtons).forEach(function (name) {
+            var btn = themeButtons[name];
+            var active = name === theme;
+            btn.classList.toggle("is-active", active);
+            btn.setAttribute("aria-pressed", active ? "true" : "false");
+          });
+        }
+        themeButtons.light.addEventListener("click", function () { setTheme("light"); });
+        themeButtons.dark.addEventListener("click", function () { setTheme("dark"); });
+        setTheme("light");
+
+        /* Busca e filtro por categoria */
+        var cards = Array.from(document.querySelectorAll(".card"));
+        var chips = Array.from(document.querySelectorAll(".cat-chip"));
+        var search = document.getElementById("search");
+        var count = document.getElementById("grid-count");
+        var noResults = document.getElementById("no-results");
+        var activeFilter = "todos";
+
+        function normalize(text) {
+          return text.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "");
+        }
+
+        function applyFilters() {
+          var term = normalize(search.value.trim());
+          var visible = 0;
+          cards.forEach(function (card) {
+            var cats = (card.getAttribute("data-cat") || "").split(" ");
+            var matchCat = activeFilter === "todos" || cats.indexOf(activeFilter) !== -1;
+            var matchTerm = !term || normalize(card.getAttribute("data-name") || "").indexOf(term) !== -1;
+            var show = matchCat && matchTerm;
+            card.hidden = !show;
+            if (show) visible++;
+          });
+          count.textContent = visible + (visible === 1 ? " item" : " itens");
+          noResults.hidden = visible !== 0;
+        }
+
+        chips.forEach(function (chip) {
+          chip.addEventListener("click", function () {
+            chips.forEach(function (c) {
+              c.classList.remove("is-active");
+              c.setAttribute("aria-pressed", "false");
+            });
+            chip.classList.add("is-active");
+            chip.setAttribute("aria-pressed", "true");
+            activeFilter = chip.getAttribute("data-filter");
+            applyFilters();
+          });
+        });
+        search.addEventListener("input", applyFilters);
+        applyFilters();
+      })();
+    </script>
+  </body>
+</html>
